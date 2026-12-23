@@ -1,0 +1,1 @@
+{"@type":"Parameter","@id":"9f6a512d-7c7f-4d72-857d-ab37996c07a5","name":"head_pack_card_g","description":"Carton per brush head in g (assumed from UTC)","version":"00.00.000","parameterScope":"GLOBAL_SCOPE","isInputParameter":true,"value":0.5}

@@ -1,0 +1,1 @@
+{"@type":"Parameter","@id":"5dbc04c6-3e8d-472e-8207-fd4a774d7273","name":"diesel_reg","description":"Diesel per kg km, regional lorry, kg (GLEC)","version":"00.00.000","parameterScope":"GLOBAL_SCOPE","isInputParameter":true,"value":5.425867507886435E-5}

@@ -1,0 +1,1 @@
+{"@type":"Parameter","@id":"fb778cff-7bd2-406b-9afc-54d4fa04b4ef","name":"charger_elec_factor","description":"Multiplier on charger electronics mass (sensitivity, base 1)","version":"00.00.000","parameterScope":"GLOBAL_SCOPE","isInputParameter":true,"value":1.0}
