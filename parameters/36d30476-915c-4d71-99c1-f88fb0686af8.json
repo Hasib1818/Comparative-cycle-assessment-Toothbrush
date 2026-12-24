@@ -1,1 +1,0 @@
-{"@type":"Parameter","@id":"36d30476-915c-4d71-99c1-f88fb0686af8","name":"charger_W","description":"Charger power in W (Braun 3757 rating)","version":"00.00.000","parameterScope":"GLOBAL_SCOPE","isInputParameter":true,"value":0.9}

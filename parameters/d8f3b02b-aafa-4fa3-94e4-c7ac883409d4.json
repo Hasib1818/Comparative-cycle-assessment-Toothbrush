@@ -1,1 +1,0 @@
-{"@type":"Parameter","@id":"d8f3b02b-aafa-4fa3-94e4-c7ac883409d4","name":"users","description":"Number of people in the functional unit","version":"00.00.000","parameterScope":"GLOBAL_SCOPE","isInputParameter":true,"value":50.0}

@@ -1,1 +1,0 @@
-{"@type":"Parameter","@id":"71662b53-8ad4-4ffc-8a03-bdf55fbc80e4","name":"charge_h_per_year","description":"Charging hours per year, 16 h every 5 days (Suarez)","version":"00.00.000","parameterScope":"GLOBAL_SCOPE","isInputParameter":true,"value":1168.0}

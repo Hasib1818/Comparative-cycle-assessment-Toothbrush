@@ -1,1 +1,0 @@
-{"@type":"Parameter","@id":"b8e97d39-7d44-488d-b7fc-b8fd145ed8a4","name":"A_plastic","description":"CFF allocation factor A, plastics (PEF)","version":"00.00.000","parameterScope":"GLOBAL_SCOPE","isInputParameter":true,"value":0.5}

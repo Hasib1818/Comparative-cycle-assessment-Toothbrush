@@ -1,1 +1,0 @@
-{"@type":"Parameter","@id":"4d78bebd-b976-442b-8076-6f4aadabfbba","name":"A_metal","description":"CFF allocation factor A, metals (PEF)","version":"00.00.000","parameterScope":"GLOBAL_SCOPE","isInputParameter":true,"value":0.2}
